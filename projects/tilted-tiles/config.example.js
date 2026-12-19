@@ -10,4 +10,7 @@ window.TILE_PLANNER_CONFIG = {
     text: 'makerworld.com/@marcorei', // shown at the bottom of the settings panel
     url: 'https://makerworld.com/@marcorei',
   },
+  // the small "Imprint" link next to the version number (legal notice of
+  // whoever hosts this copy)
+  imprint: 'https://marcorei.com/general/imprint/',
 };
